@@ -89,7 +89,7 @@ a { color: inherit; }
   color: #ffffff;
   font-weight: 700;
   font-size: 2em;                         /* D, R, P are twice the size of the rest */
-  text-shadow: 0 2px 0 #0E046F, 2px 3px 0 #05A663, 3px 5px 0 #0E046F, 5px 8px 8px rgba(0, 0, 0, 0.45);
+  text-shadow: 0 2px 0 #0E046F, 2px 3px 0 #62c476, 3px 5px 0 #0E046F, 5px 8px 8px rgba(0, 0, 0, 0.45);
 }
 
 /* HERO BUTTONS */
