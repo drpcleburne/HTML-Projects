@@ -83,7 +83,7 @@ a { color: inherit; }
   text-transform: none;
   margin: 6px 0 4px;
   color: #05A663;
-  text-shadow: 1px 2px 0 #0E046F, 2px 4px 6px rgba(0, 0, 0, 0.45);
+  text-shadow: 1px 2px 0 #0E046F, -1px -1px 0 #0E046F, 2px 4px 6px rgba(0, 0, 0, 0.55);
 }
 .word.motto b {
   color: #ffffff;
