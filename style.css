@@ -77,6 +77,21 @@ a { color: inherit; }
   text-shadow: 0 2px 0 #123a8a, 2px 3px 0 #00704a, 3px 6px 0 #123a8a, 5px 9px 0 #065c3c, 7px 14px 16px rgba(0, 0, 0, 0.4);
 }
 
+.word.motto {
+  font-size: clamp(20px, 3.6vw, 40px);
+  letter-spacing: 0.08em;
+  text-transform: none;
+  margin: 6px 0 4px;
+  color: #05A663;
+  text-shadow: 1px 2px 0 #0E046F, 2px 4px 6px rgba(0, 0, 0, 0.45);
+}
+.word.motto b {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.3em;
+  text-shadow: 0 2px 0 #0E046F, 2px 3px 0 #05A663, 3px 5px 0 #0E046F, 5px 8px 8px rgba(0, 0, 0, 0.45);
+}
+
 /* HERO BUTTONS */
 .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
 
@@ -342,6 +357,7 @@ footer span { color: #8ea89a; font-size: 0.9rem; }
 }
 
 @media (max-width: 600px) {
+  .word.motto { letter-spacing: 0.03em; }
   .hero { padding: 38px 16px 32px; }
   .word.blue { letter-spacing: 0.08em; }
   .actions { flex-direction: column; align-items: stretch; }
