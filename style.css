@@ -311,6 +311,47 @@ button[type="submit"]:disabled { opacity: 0.6; cursor: wait; }
 
 .note { margin: 0; color: #00704a; font-weight: 700; }
 
+/* Homepage Blog Invitation */
+
+.blog-invitation {
+    background: #f4f1ea;
+    color: #142033;
+    text-align: center;
+    padding: 55px 25px;
+    margin-top: 50px;
+    border-top: 4px solid #00704a;
+}
+
+.blog-invitation h2 {
+    color: #123a8a;
+    font-family: "Oswald", "Arial Narrow", sans-serif;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.blog-invitation p {
+    max-width: 750px;
+    margin: 12px auto;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.blog-button {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 13px 28px;
+    background: #00704a;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.blog-button:hover {
+    background: #123a8a;
+}
+
 
 /* =========================================
    CONTACT SECTION
