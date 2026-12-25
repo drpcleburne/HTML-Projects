@@ -300,4 +300,11 @@ body.blog-site {
     .categories-section {
         padding: 25px;
     }
+   /* Control the logo size in the blog header */
+.blog-header > a img {
+    display: block;
+    width: 48px;
+    max-width: 48px;
+    height: auto;
+}
 }
